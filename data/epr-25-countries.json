@@ -1,0 +1,231 @@
+{
+  "updated": "2026-12-07",
+  "source": "https://www.szboran.cn/en/eu-vat-epr-compliance/",
+  "countries": [
+    {
+      "code": "de",
+      "country_cc": "DE",
+      "name_zh": "德国",
+      "tier": "major",
+      "categories": "包装法 (1 个工作日 / 年度); WEEE (3-4 周 / 月度); WEEE 增加类目 (2-3 周 / 随 WEEE 申报); WEEE 增加品牌 (2-3 周 / 随 WEEE 申报); 电池法 (1-3 周 / 年度); 电池法增加品牌 (1-3 周 / 年度); 工业电池法 (4-5 周 / —); 塑料法（一次性塑料基金） (3-5 个工作日 / 年度)",
+      "url_en": "https://www.szboran.cn/en/epr/de/",
+      "url_zh": "https://www.szboran.cn/epr/de/"
+    },
+    {
+      "code": "fr",
+      "country_cc": "FR",
+      "name_zh": "法国",
+      "tier": "major",
+      "categories": "包装法 (1-2 周 / 年度); WEEE (2-3 周 / 年度); 电池法 (2-3 周 / 年度)",
+      "url_en": "https://www.szboran.cn/en/epr/fr/",
+      "url_zh": "https://www.szboran.cn/epr/fr/"
+    },
+    {
+      "code": "uk",
+      "country_cc": "UK",
+      "name_zh": "英国",
+      "tier": "major",
+      "categories": "包装法 (6-8 周 / —); 电池法 (6-8 周 / —); WEEE (3-4 个工作日 / —)",
+      "url_en": "https://www.szboran.cn/en/epr/uk/",
+      "url_zh": "https://www.szboran.cn/epr/uk/"
+    },
+    {
+      "code": "es",
+      "country_cc": "ES",
+      "name_zh": "西班牙",
+      "tier": "major",
+      "categories": "包装法（已有西班牙 VAT） (4-8 周 / 年度); 包装法（没有西班牙 VAT） (2-3 个月 / 年度); 电池法 (4-5 周 / 季度); WEEE (2-3 周 / 年度); 增加类目或品牌 (2-3 周 / —)",
+      "url_en": "https://www.szboran.cn/en/epr/es/",
+      "url_zh": "https://www.szboran.cn/epr/es/"
+    },
+    {
+      "code": "it",
+      "country_cc": "IT",
+      "name_zh": "意大利",
+      "tier": "major",
+      "categories": "包装法 (8-10 周 / 年度); WEEE (8-10 周 / 年度); 电池法 (4-8 周 / 年度); 电池法 + WEEE (8-10 周 / 年度); 包装法 + WEEE + 电池法 (8-10 周 / 年度); 增加类目或品牌 (1-2 周 / 年度)",
+      "url_en": "https://www.szboran.cn/en/epr/it/",
+      "url_zh": "https://www.szboran.cn/epr/it/"
+    },
+    {
+      "code": "pl",
+      "country_cc": "PL",
+      "name_zh": "波兰",
+      "tier": "major",
+      "categories": "包装法 (3-4 周 / 年度); 包装法 + 电池法 (3-4 周 / 年度); 包装法 + WEEE (3-4 周 / 年度); 包装法 + WEEE + 电池法 (8-12 周 / 年度); 增加品牌 (3-4 周 / 年度); 增加类别 (3-4 周 / 年度)",
+      "url_en": "https://www.szboran.cn/en/epr/pl/",
+      "url_zh": "https://www.szboran.cn/epr/pl/"
+    },
+    {
+      "code": "at",
+      "country_cc": "AT",
+      "name_zh": "奥地利",
+      "tier": "major",
+      "categories": "包装法 (按季度集中下号 / 年度); WEEE (按季度集中下号 / 年度); WEEE 增加类目 (按季度集中下号 / 年度); 电池法 (按季度集中下号 / 年度)",
+      "url_en": "https://www.szboran.cn/en/epr/at/",
+      "url_zh": "https://www.szboran.cn/epr/at/"
+    },
+    {
+      "code": "nl",
+      "country_cc": "NL",
+      "name_zh": "荷兰",
+      "tier": "major",
+      "categories": "包装法 (6-8 周 / 年度); WEEE (1-2 周 / 年度); 电池法 (1-2 周 / 年度)",
+      "url_en": "https://www.szboran.cn/en/epr/nl/",
+      "url_zh": "https://www.szboran.cn/epr/nl/"
+    },
+    {
+      "code": "se",
+      "country_cc": "SE",
+      "name_zh": "瑞典",
+      "tier": "major",
+      "categories": "包装法 (4-8 周 / 年度); WEEE (3-5 周 / 月度); 电池法 (3-5 周 / 季度)",
+      "url_en": "https://www.szboran.cn/en/epr/se/",
+      "url_zh": "https://www.szboran.cn/epr/se/"
+    },
+    {
+      "code": "be",
+      "country_cc": "BE",
+      "name_zh": "比利时",
+      "tier": "major",
+      "categories": "包装法 (6-8 周 / 年度); WEEE (6-8 周 / 年度); 电池法 (6-8 周 / 年度)",
+      "url_en": "https://www.szboran.cn/en/epr/be/",
+      "url_zh": "https://www.szboran.cn/epr/be/"
+    },
+    {
+      "code": "dk",
+      "country_cc": "DK",
+      "name_zh": "丹麦",
+      "tier": "major",
+      "categories": "包装法 (6-10 周 / 年度); 电池法 (6-10 周 / 年度); WEEE (6-10 周 / —)",
+      "url_en": "https://www.szboran.cn/en/epr/dk/",
+      "url_zh": "https://www.szboran.cn/epr/dk/"
+    },
+    {
+      "code": "ie",
+      "country_cc": "IE",
+      "name_zh": "爱尔兰",
+      "tier": "major",
+      "categories": "包装法 (2-3 周 / —); WEEE (2-3 周 / 月度); 电池法 (2-3 周 / 月度); WEEE + 电池法 (6-8 周 / 月度)",
+      "url_en": "https://www.szboran.cn/en/epr/ie/",
+      "url_zh": "https://www.szboran.cn/epr/ie/"
+    },
+    {
+      "code": "cz",
+      "country_cc": "CZ",
+      "name_zh": "捷克",
+      "tier": "major",
+      "categories": "包装法 (6-10 周 / 年度); WEEE (8-10 周 / 季度); 电池法 (2-3 周 / 年度)",
+      "url_en": "https://www.szboran.cn/en/epr/cz/",
+      "url_zh": "https://www.szboran.cn/epr/cz/"
+    },
+    {
+      "code": "pt",
+      "country_cc": "PT",
+      "name_zh": "葡萄牙",
+      "tier": "standard",
+      "categories": "包装法、电池法、WEEE (8-12 周 / 季度)",
+      "url_en": "https://www.szboran.cn/en/epr/pt/",
+      "url_zh": "https://www.szboran.cn/epr/pt/"
+    },
+    {
+      "code": "no",
+      "country_cc": "NO",
+      "name_zh": "挪威",
+      "tier": "standard",
+      "categories": "包装法、电池法、WEEE (4-6 周 / 年度)",
+      "url_en": "https://www.szboran.cn/en/epr/no/",
+      "url_zh": "https://www.szboran.cn/epr/no/"
+    },
+    {
+      "code": "fi",
+      "country_cc": "FI",
+      "name_zh": "芬兰",
+      "tier": "standard",
+      "categories": "包装法、电池法、WEEE (6-10 周 / 年度)",
+      "url_en": "https://www.szboran.cn/en/epr/fi/",
+      "url_zh": "https://www.szboran.cn/epr/fi/"
+    },
+    {
+      "code": "gr",
+      "country_cc": "GR",
+      "name_zh": "希腊",
+      "tier": "standard",
+      "categories": "包装法、电池法、WEEE (4-6 周 / 包装法年度、电池法季度、WEEE 月度)",
+      "url_en": "https://www.szboran.cn/en/epr/gr/",
+      "url_zh": "https://www.szboran.cn/epr/gr/"
+    },
+    {
+      "code": "lu",
+      "country_cc": "LU",
+      "name_zh": "卢森堡",
+      "tier": "standard",
+      "categories": "包装法、电池法、WEEE (4-8 周 / 包装法年度，电池法和 WEEE 季度)",
+      "url_en": "https://www.szboran.cn/en/epr/lu/",
+      "url_zh": "https://www.szboran.cn/epr/lu/"
+    },
+    {
+      "code": "hu",
+      "country_cc": "HU",
+      "name_zh": "匈牙利",
+      "tier": "standard",
+      "categories": "包装法、电池法、WEEE (10-18 周 / 季度)",
+      "url_en": "https://www.szboran.cn/en/epr/hu/",
+      "url_zh": "https://www.szboran.cn/epr/hu/"
+    },
+    {
+      "code": "ro",
+      "country_cc": "RO",
+      "name_zh": "罗马尼亚",
+      "tier": "standard",
+      "categories": "电池法、WEEE (6-10 周 / 月度)",
+      "url_en": "https://www.szboran.cn/en/epr/ro/",
+      "url_zh": "https://www.szboran.cn/epr/ro/"
+    },
+    {
+      "code": "lv",
+      "country_cc": "LV",
+      "name_zh": "拉脱维亚",
+      "tier": "standard",
+      "categories": "电池法、WEEE、包装法 (6-8 周 / 季度)",
+      "url_en": "https://www.szboran.cn/en/epr/lv/",
+      "url_zh": "https://www.szboran.cn/epr/lv/"
+    },
+    {
+      "code": "ee",
+      "country_cc": "EE",
+      "name_zh": "爱沙尼亚",
+      "tier": "standard",
+      "categories": "电池法、WEEE (6-8 周 / 季度)",
+      "url_en": "https://www.szboran.cn/en/epr/ee/",
+      "url_zh": "https://www.szboran.cn/epr/ee/"
+    },
+    {
+      "code": "ch",
+      "country_cc": "CH",
+      "name_zh": "瑞士",
+      "tier": "standard",
+      "categories": "电池法、WEEE (6-8 周 / 季度)",
+      "url_en": "https://www.szboran.cn/en/epr/ch/",
+      "url_zh": "https://www.szboran.cn/epr/ch/"
+    },
+    {
+      "code": "bg",
+      "country_cc": "BG",
+      "name_zh": "保加利亚",
+      "tier": "standard",
+      "categories": "电池法、WEEE (8-10 周 / 月度)",
+      "url_en": "https://www.szboran.cn/en/epr/bg/",
+      "url_zh": "https://www.szboran.cn/epr/bg/"
+    },
+    {
+      "code": "sk",
+      "country_cc": "SK",
+      "name_zh": "斯洛伐克",
+      "tier": "standard",
+      "categories": "电池法、WEEE、包装法 (8-10 周 / 季度)",
+      "url_en": "https://www.szboran.cn/en/epr/sk/",
+      "url_zh": "https://www.szboran.cn/epr/sk/"
+    }
+  ]
+}

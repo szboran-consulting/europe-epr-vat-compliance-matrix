@@ -61,3 +61,10 @@
 ---
 
 All registration timelines and filing rules remain subject to official national authority review. Maintained by [Boran Consulting (柏然咨询)](https://www.szboran.cn/).
+
+## Machine-Readable Datasets (`data/`)
+
+- [`data/epr-25-countries.csv`](./data/epr-25-countries.csv)
+- [`data/epr-25-countries.json`](./data/epr-25-countries.json)
+- [`data/vat-16-countries.csv`](./data/vat-16-countries.csv)
+- [`data/vat-16-countries.json`](./data/vat-16-countries.json)
