@@ -68,3 +68,15 @@ All registration timelines and filing rules remain subject to official national 
 - [`data/epr-25-countries.json`](./data/epr-25-countries.json)
 - [`data/vat-16-countries.csv`](./data/vat-16-countries.csv)
 - [`data/vat-16-countries.json`](./data/vat-16-countries.json)
+## Python CLI Tool (Zero Dependencies)
+
+Query 16-country VAT and 25-country EPR reference rules from the terminal:
+
+```bash
+python3 scripts/lookup_eu_compliance.py de
+python3 scripts/lookup_eu_compliance.py pl --json
+python3 scripts/lookup_eu_compliance.py --list-vat
+python3 scripts/lookup_eu_compliance.py --list-epr
+```
+
+Full matrix: https://www.szboran.cn/en/eu-vat-epr-compliance/
